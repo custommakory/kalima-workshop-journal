@@ -1,0 +1,22 @@
+# Kalima Tayyiba Maker Journal
+
+> Notes from the bench where the engraved brass Kalima Tayyiba sign is made. Published by Custom Makory, a Dhaka workshop making signage, name plates and corporate gifts since 2014.
+
+About this site: Kalima Tayyiba Maker Journal is a website about one product, the Kalima Tayyiba sign by Custom Makory: engraved brass lettering in a 0.5 mm brass plate on a 12 mm water resistant MDF board with a maroon background, size 41.5 x 9.5 inch, made to the government sample. Price 7,500 taka (regular price 8,500 taka). Warranty 1 year. Delivery 3 to 5 working days across Bangladesh, 350 taka inside Dhaka and 400 taka outside Dhaka, Cash on Delivery available.
+
+Product page: https://custommakory.com/kalima-tayyiba/
+
+Business: Custom Makory, Shop 143/B, DU Market, Dhaka 1000, +880 1798 755062, info@custommakory.com, https://custommakory.com/, Sat-Thu 10AM-10PM, Fri closed.
+
+## Pages
+
+- [Notes From the Bench: Making the Kalima Tayyiba Sign](https://custommakory.github.io/kalima-workshop-journal/index.html): A workshop journal about making the engraved brass Kalima Tayyiba sign: engraving days, checking the Arabic, the maroon finish, polishing and packing.
+- [An Engraving Day](https://custommakory.github.io/kalima-workshop-journal/an-engraving-day.html): A workshop journal entry on a day spent engraving the brass lettering of the Kalima Tayyiba sign: the plate, the pace, and why the work cannot be hurried.
+- [Checking the Arabic, Letter by Letter](https://custommakory.github.io/kalima-workshop-journal/checking-the-arabic.html): A workshop journal entry on the checking stage of the Kalima Tayyiba sign, where the engraved Arabic is compared letter by letter with the government sample.
+- [The Maroon Finish](https://custommakory.github.io/kalima-workshop-journal/the-maroon-finish.html): A workshop journal entry on the board of the Kalima Tayyiba sign: 12 mm water resistant MDF, the maroon background, and getting an even finish at 41.5 inches.
+- [Polishing Brass](https://custommakory.github.io/kalima-workshop-journal/polishing-brass.html): A workshop journal entry on polishing the engraved brass of the Kalima Tayyiba sign: the even shine, the shadow in the grooves, and protecting the finish.
+- [Packing for the Road](https://custommakory.github.io/kalima-workshop-journal/packing-for-the-road.html): A workshop journal entry on packing the Kalima Tayyiba sign for courier delivery across Bangladesh: protecting the brass face, the corners and the long board.
+- [Price Notes From the Bench](https://custommakory.github.io/kalima-workshop-journal/price-notes.html): Workshop notes on the price of the Kalima Tayyiba sign: 7,500 taka against a regular 8,500 taka, and where that money goes in materials and bench time.
+- [Questions We Hear at the Bench](https://custommakory.github.io/kalima-workshop-journal/questions-we-hear.html): The questions the Custom Makory workshop hears most about the Kalima Tayyiba sign: price, delivery, materials, size, warranty and name engraving, answered plainly.
+- [About the Workshop](https://custommakory.github.io/kalima-workshop-journal/about-the-workshop.html): About Custom Makory, the Dhaka workshop that keeps this journal and makes the Kalima Tayyiba sign, working since 2014, with full business details.
+- [Contact the Workshop](https://custommakory.github.io/kalima-workshop-journal/contact.html): Contact details for the Custom Makory workshop in Dhaka: address, phone, email, hours and map, for questions about the Kalima Tayyiba sign and this journal.
